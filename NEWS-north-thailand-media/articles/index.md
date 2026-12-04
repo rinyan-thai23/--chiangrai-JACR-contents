@@ -4,6 +4,8 @@
 
 | 公開日 | タイトル | エリア | ファイル |
 |---|---|---|---|
+| 2026-12-04 | チェンライ市郊外の学校で地下水からヒ素、児童・教職員370人に影響 | メーヤオ | [2026-12-04-mae-yao-school-groundwater-arsenic.md](./2026-12-04-mae-yao-school-groundwater-arsenic.md) |
+| 2026-12-04 | コック川・サイ川汚染、ミャンマー側に鉱山6カ月停止を提案 国境地点の観測所6カ所設置では合意 | メーサイ | [2026-12-04-tachileik-mine-halt-proposal.md](./2026-12-04-tachileik-mine-halt-proposal.md) |
 | 2026-11-27 | メーサイ川汚染、タイ・ミャンマー初回協議 ミャンマー側の観測点追加などで合意 | メーサイ | [2026-11-27-mae-sai-thailand-myanmar-jwg-agreement.md](./2026-11-27-mae-sai-thailand-myanmar-jwg-agreement.md) |
 | 2026-11-20 | メーサイ川汚染、現場に即席検査キット タイ・ミャンマー・中国の合同協議は11月25〜26日に | メーサイ | [2026-11-20-mae-sai-m-sense-and-joint-meeting.md](./2026-11-20-mae-sai-m-sense-and-joint-meeting.md) |
 | 2026-11-13 | メーサイ川汚染、知事が緊急会議 ミャンマーとの交渉は首相レベルに | メーサイ | [2026-11-13-mae-sai-crisis-escalates-national.md](./2026-11-13-mae-sai-crisis-escalates-national.md) |
