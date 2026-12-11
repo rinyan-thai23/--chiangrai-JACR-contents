@@ -4,6 +4,8 @@
 
 | 公開日 | タイトル | エリア | ファイル |
 |---|---|---|---|
+| 2026-12-11 | メーヤオの学校ヒ素問題、健康検査で教職員・児童への影響は現時点で確認されず | メーヤオ | [2026-12-11-mae-yao-school-health-screening-update.md](./2026-12-11-mae-yao-school-health-screening-update.md) |
+| 2026-12-11 | チェンセン郡メコン川岸で銃撃戦、覚醒剤錠剤1000万錠を押収 | チェンセン | [2026-12-11-chiang-saen-drug-seizure.md](./2026-12-11-chiang-saen-drug-seizure.md) |
 | 2026-12-04 | チェンライ市郊外の学校で地下水からヒ素、児童・教職員370人に影響 | メーヤオ | [2026-12-04-mae-yao-school-groundwater-arsenic.md](./2026-12-04-mae-yao-school-groundwater-arsenic.md) |
 | 2026-12-04 | コック川・サイ川汚染、ミャンマー側に鉱山6カ月停止を提案 国境地点の観測所6カ所設置では合意 | メーサイ | [2026-12-04-tachileik-mine-halt-proposal.md](./2026-12-04-tachileik-mine-halt-proposal.md) |
 | 2026-11-27 | メーサイ川汚染、タイ・ミャンマー初回協議 ミャンマー側の観測点追加などで合意 | メーサイ | [2026-11-27-mae-sai-thailand-myanmar-jwg-agreement.md](./2026-11-27-mae-sai-thailand-myanmar-jwg-agreement.md) |
