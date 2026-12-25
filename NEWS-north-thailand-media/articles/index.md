@@ -4,6 +4,8 @@
 
 | 公開日 | タイトル | エリア | ファイル |
 |---|---|---|---|
+| 2026-12-25 | メーサイで年越しイベント「2つの国、ひとつの幸せ」 水質汚染を避け会場をノーンナムプー公園に | メーサイ | [2026-12-25-mae-sai-two-nations-countdown.md](./2026-12-25-mae-sai-two-nations-countdown.md) |
+| 2026-12-25 | メーサイ郡の山中で銃撃戦、覚醒剤錠剤260万錠を押収 | メーサイ | [2026-12-25-mae-sai-drug-seizure-pha-hee.md](./2026-12-25-mae-sai-drug-seizure-pha-hee.md) |
 | 2026-12-18 | コック川汚染、国家環境委員会が「汚染規制区域」指定を原則承認 官報告示は年末〜年始の見通し | コック川流域 | [2026-12-18-kok-river-pollution-control-zone-approved.md](./2026-12-18-kok-river-pollution-control-zone-approved.md) |
 | 2026-12-18 | チェンセン対岸の経済特区で大規模摘発、コールセンター詐欺拠点から2000人超を拘束 | チェンセン | [2026-12-18-golden-triangle-scam-raid.md](./2026-12-18-golden-triangle-scam-raid.md) |
 | 2026-12-11 | メーヤオの学校ヒ素問題、健康検査で教職員・児童への影響は現時点で確認されず | メーヤオ | [2026-12-11-mae-yao-school-health-screening-update.md](./2026-12-11-mae-yao-school-health-screening-update.md) |
