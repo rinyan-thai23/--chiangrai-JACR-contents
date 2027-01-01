@@ -312,7 +312,14 @@ function main() {
   const items = files.map((file) => {
     const slug = file.replace(/\.md$/, "");
     const raw = readFileSync(join(ARTICLES_DIR, file), "utf8");
-    return { slug, rawContent: raw, article: parseArticle(raw) };
+    const article = parseArticle(raw);
+    if (article.tags.length < 3) {
+      console.error(
+        `[警告] ${file}: タグが${article.tags.length}個しかありません（必須は3個: 国/県・エリア・カテゴリ）。` +
+          `カテゴリ判定が先頭タグに誤ってフォールバックしている可能性があります（現在の判定結果: category="${article.category}"）。`
+      );
+    }
+    return { slug, rawContent: raw, article };
   });
 
   const digestHtml = renderDigestHtml(items, batchDate);

@@ -4,6 +4,7 @@
 
 | 公開日 | タイトル | エリア | ファイル |
 |---|---|---|---|
+| 2027-01-01 | チェンライ県2027年度予算、要求額の1割強に圧縮 知事が9機関に調達の迅速化指示 | チェンライ | [2027-01-01-chiang-rai-budget-cut-fy2027.md](./2027-01-01-chiang-rai-budget-cut-fy2027.md) |
 | 2026-12-25 | メーサイで年越しイベント「2つの国、ひとつの幸せ」 水質汚染を避け会場をノーンナムプー公園に | メーサイ | [2026-12-25-mae-sai-two-nations-countdown.md](./2026-12-25-mae-sai-two-nations-countdown.md) |
 | 2026-12-25 | メーサイ郡の山中で銃撃戦、覚醒剤錠剤260万錠を押収 | メーサイ | [2026-12-25-mae-sai-drug-seizure-pha-hee.md](./2026-12-25-mae-sai-drug-seizure-pha-hee.md) |
 | 2026-12-18 | コック川汚染、国家環境委員会が「汚染規制区域」指定を原則承認 官報告示は年末〜年始の見通し | コック川流域 | [2026-12-18-kok-river-pollution-control-zone-approved.md](./2026-12-18-kok-river-pollution-control-zone-approved.md) |
